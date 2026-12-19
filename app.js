@@ -73,7 +73,8 @@ function erase(x,y){var a=ann(T.id),hit=false,e=document.elementFromPoint(x,y),m
  if(hit)renderAll();else if(n!=a.ink.length)paintInk();if(hit||n!=a.ink.length)act.ch=true}
 function cancel(){if(!act)return;if(act.live)act.live.remove();previewClear();if(act.k=='er'){if(act.ch)saveA();else undo.pop()}act=null}
 sc.addEventListener('pointerdown',function(e){if(!sc.classList.contains('tool')||e.target.closest('.free'))return;cancelAnimationFrame(raf);
- var side=e.pointerType=='pen'&&(e.button==2||e.button==5||(e.buttons&34)>0);
+ var ns=false;try{ns=!!(N&&N.side&&N.side())}catch(_){}var side=e.pointerType=='pen'&&(e.button==2||e.button==5||(e.buttons&34)>0||ns);
+ if(e.pointerType=='pen'&&(S.pdbg||0)<8){S.pdbg=(S.pdbg||0)+1;saveS();var dg='';try{dg=N&&N.dbg?N.dbg():''}catch(_){}toast('Kalem testi: yan düğme '+(side?'ALGILANDI':'yok')+' ('+e.button+'/'+e.buttons+' '+dg+')')}
  if(e.pointerType=='pen'&&!S.penOnly&&!S.penSeen){S.penOnly=true;S.penSeen=1;saveS();setTool(tool);toast('Tablet kalemi algılandı: kalem çizer, parmak kaydırır')}
  if(e.pointerType!='pen'&&act&&act.type=='pen')return;
  ptr[e.pointerId]={x:e.clientX,y:e.clientY,type:e.pointerType};try{sc.setPointerCapture(e.pointerId)}catch(_){}
