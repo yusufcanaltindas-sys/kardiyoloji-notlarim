@@ -1,0 +1,258 @@
+<h1>x</h1>
+<p>Kalıcı kalp pili, CRT ve ICD aynı temel parçalardan oluşur: bir jeneratör (pil ve devre) ve kalbe uzanan lead'ler. Fark, cihazın ne yaptığındadır. Pacemaker yavaş kalbi hızlandırır; CRT iki ventrikülü eşzamanlı kasılmaya zorlar; ICD hızlı ve öldürücü ritimleri sonlandırır. ICD ve CRT-D aynı zamanda pacemaker işlevi de görür.</p>
+<p class="tip">Akılda tutma: Pacemaker "yavaşı hızlandırır", ICD "hızlıyı durdurur", CRT "dissenkroniyi düzeltir".</p>
+
+<h2>Temel kavramlar</h2>
+<ul>
+<li><p><strong>Pacing (uyarı):</strong> Cihazın lead ucundan elektrik verip miyokardı depolarize etmesi. EKG'de dik, ince bir "spike" görülür.</p></li>
+<li><p><strong>Capture (yakalama):</strong> Spike'ın ardından miyokardın gerçekten depolarize olması; spike'ı bir P dalgası veya QRS izler.</p></li>
+<li><p><strong>Capture eşiği:</strong> Miyokardı yakalayan en düşük enerji (volt ve milisaniye). Cihaz güvenlik payıyla bunun üstünde programlanır.</p></li>
+<li><p><strong>Sensing (algılama):</strong> Cihazın kalbin kendi elektriğini görmesi. Algılarsa kendi uyarısını vermez (inhibisyon).</p></li>
+<li><p><strong>Alt hız sınırı:</strong> Kalp bu hızın altına düşerse cihaz uyarır; örneğin 60/dk.</p></li>
+<li><p><strong>Unipolar ve bipolar lead:</strong> Bipolar lead'de iki elektrot lead ucundadır; daha küçük spike ve daha az kas gürültüsü algılar. Günümüzde lead'lerin çoğu bipolardır.</p></li>
+<li><p><strong>Aktif ve pasif fiksasyon:</strong> Aktif fiksasyonlu lead miyokarda vida ile tutunur; pasif fiksasyonlu lead uçtaki kancalarla trabeküllere takılır.</p></li>
+</ul>
+
+<h2>Lead'ler nereye konur?</h2>
+<img src="img/pil-lead.png" alt="Kalp pili lead'lerinin yerleşimi">
+<p>Jeneratör genellikle sol (sağ elini kullananlarda) infraklaviküler bölgede deri altında veya kas altında bir cebe yerleştirilir. Lead'ler sefalik, aksiller veya subklavyen venden superior vena kava yoluyla kalbe ilerletilir.</p>
+<ul>
+<li><p><strong>Atriyal lead:</strong> Sağ atriyal apendikse, "J" şeklinde yerleştirilir. Atriyumu algılar ve uyarır.</p></li>
+<li><p><strong>Sağ ventrikül lead'i:</strong> Klasik yeri RV apeksidir; günümüzde sıklıkla septuma da konur. Ventrikülü algılar ve uyarır.</p></li>
+<li><p><strong>ICD lead'i:</strong> RV'ye konan özel bir lead'dir. Pacing ve sensing yapmasının yanında üzerinde kalın şok bobinleri bulunur: RV'de bir bobin, bazı modellerde SVC'de ikinci bir bobin. Şok, bobin ile jeneratör gövdesi arasında verilir.</p></li>
+<li><p><strong>LV lead'i (CRT):</strong> Sol ventrikül içine doğrudan konmaz; sağ atriyumdan koroner sinüse girilir ve sol ventrikülün epikardiyal yüzündeki bir vene (ideal olarak lateral veya posterolateral ven) ilerletilir. Sol ventrikülün en geç kasılan bölgesini uyarmak amaçlanır.</p></li>
+<li><p><strong>Konduksiyon sistemi pacing:</strong> His demeti lead'i AV düğümün hemen altına, triküspit halkası yakınına; sol dal alanı lead'i interventriküler septumun içine, sol tarafa doğru vidalanır.</p></li>
+<li><p><strong>Leadless pacemaker:</strong> Küçük bir kapsül femoral venden RV'ye yerleştirilir; lead'i ve cebi yoktur. Klasik olarak tek odacıklı VVI pacing yapar; yeni modeller atriyumu da algılayabilir.</p></li>
+<li><p><strong>Subkütan ICD (S-ICD):</strong> Lead kalbe ve damara girmez; deri altında sternumun yanına, jeneratör sol lateral göğüs duvarına konur. Bradikardi pacing'i ve ATP yapamaz.</p></li>
+</ul>
+
+<h2>Pacemaker kodu: harfler ne anlatır?</h2>
+<p>Pacemaker modları NBG kodu (NASPE/BPEG) ile yazılır. Her harfin yeri sabit bir soruya cevaptır.</p>
+<div class="kt"><table>
+<thead><tr><th>Harf</th><th>Soru</th><th>Seçenekler</th></tr></thead>
+<tbody>
+<tr><th>1. harf</th><td>Hangi odacığı uyarır (pace)?</td><td>A: atriyum · V: ventrikül · D: ikisi (dual) · O: hiçbiri</td></tr>
+<tr><th>2. harf</th><td>Hangi odacığı algılar (sense)?</td><td>A · V · D · O</td></tr>
+<tr><th>3. harf</th><td>Algılayınca ne yapar?</td><td>I: inhibe olur (uyarı vermez) · T: tetikler (uyarı verir) · D: ikisi · O: hiçbiri</td></tr>
+<tr><th>4. harf</th><td>Hız cevabı var mı?</td><td>R: hız yanıtlı (egzersizde hızlanır) · O: yok</td></tr>
+<tr><th>5. harf</th><td>Çoklu bölge pacing</td><td>A · V · D · O (örneğin CRT'de V)</td></tr>
+</tbody></table></div>
+<style>
+.kt{overflow-x:auto;margin:10px 0 16px;border:1px solid var(--line);border-radius:10px;-webkit-overflow-scrolling:touch}
+.kt table{border-collapse:separate;border-spacing:0;min-width:520px;font-size:14px;line-height:1.4}
+.kt th,.kt td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:7px 8px;vertical-align:top;text-align:left}
+.kt thead th{background:var(--bar);color:#fff;font-weight:600}
+.kt tbody th{background:var(--soft);color:var(--red);font-weight:700;position:sticky;left:0;z-index:1}
+</style>
+<p class="tip">Akılda tutma: "Uyar–algıla–tepki–hız". VVIR: ventrikülü uyarır, ventrikülü algılar, algılayınca inhibe olur, hız yanıtlıdır.</p>
+
+<h2>Modlar tek tek</h2>
+<h3>AAI(R)</h3>
+<ul>
+<li><p>Atriyumu algılar ve uyarır. Atriyumun kendi atımı varsa susar.</p></li>
+<li><p>Yalnızca AV iletimi sağlam olan sinüs düğümü hastalığında kullanılabilir. AV blok gelişirse koruma sağlamaz; bu yüzden günümüzde nadir kullanılır.</p></li>
+</ul>
+<h3>VVI(R)</h3>
+<ul>
+<li><p>Ventrikülü algılar ve uyarır. Ventrikülün kendi atımı alt hız sınırının üstündeyse susar.</p></li>
+<li><p>Atriyumla senkron değildir; atriyum ve ventrikül bağımsız kasılabilir.</p></li>
+<li><p><strong>Ana endikasyon:</strong> Kalıcı AF'ye eşlik eden bradikardi veya AV blok. Atriyum zaten fibrile olduğu için atriyal lead'e gerek yoktur.</p></li>
+<li><p>Sinüs ritmindeki hastada pacemaker sendromuna yol açabilir.</p></li>
+</ul>
+<h3>DDD(R)</h3>
+<ul>
+<li><p>İki odacığı da algılar ve uyarır; en fizyolojik moddur.</p></li>
+<li><p><strong>Çalışma mantığı:</strong></p></li>
+<li><p>Atriyum alt hız sınırının altındaysa atriyumu uyarır (A pace); kendi P'si varsa susar (A sense).</p></li>
+<li><p>Atriyal olaydan sonra programlanan AV gecikmesi kadar bekler. Bu sürede ventrikülün kendi atımı gelirse susar (V sense); gelmezse ventrikülü uyarır (V pace).</p></li>
+<li><p>Algılanan P dalgası ventrikül uyarısını tetikler; buna "atriyal izleme" (tracking) denir. Bu nedenle 3. harf D'dir: hem inhibe eder hem tetikler.</p></li>
+<li><p><strong>Kullanım:</strong> Sinüs ritmi korunmuş AV bloklu hasta ve sinüs düğümü hastalığı.</p></li>
+<li><p><strong>Üst izleme hızı:</strong> Atriyal taşikardide ventrikülün de çok hızlanmasını önlemek için konan sınır.</p></li>
+<li><p><strong>Mod değiştirme (mode switch):</strong> Cihaz AF veya flutter algılarsa atriyumu izlemeyi bırakıp DDI veya VVI benzeri bir moda geçer; AF bitince DDD'ye döner.</p></li>
+</ul>
+<h3>DDI(R)</h3>
+<ul>
+<li><p>İki odacığı da algılar ve uyarır, ama algıladığı P dalgasına göre ventrikülü <strong>tetiklemez</strong>; yalnız inhibe olur.</p></li>
+<li><p>Atriyal taşikardi veya paroksismal AF sırasında ventrikülün hızlı atriyal ritmi takip etmesini önler.</p></li>
+<li><p>Mod değiştirme sırasında cihazın geçtiği mod genellikle budur.</p></li>
+</ul>
+<h3>VDD</h3>
+<ul>
+<li><p>Atriyumu ve ventrikülü algılar, yalnız ventrikülü uyarır. Sinüs düğümü sağlam AV bloklu hasta için tek lead'li bir seçenektir; günümüzde nadirdir.</p></li>
+</ul>
+<h3>VOO ve DOO: asenkron modlar</h3>
+<ul>
+<li><p>Hiçbir şey algılamaz, sabit hızda uyarır. Hastanın kendi ritmine bakmaz.</p></li>
+<li><p><strong>Kullanım:</strong> Elektrokoter kullanılan cerrahi sırasında cihazın paraziti kalp atımı sanıp susmasını önlemek için; mıknatıs konunca pacemaker bu moda geçer.</p></li>
+<li><p><strong>Risk:</strong> Uyarı kendi atımın T dalgasına denk gelirse (R üstünde T) ventriküler aritmi tetikleyebilir.</p></li>
+<li><p>"VVO" gibi bir mod kullanılmaz; doğru yazım VOO veya VVI'dır.</p></li>
+</ul>
+<h3>ODO ve OVO</h3>
+<ul>
+<li><p>Yalnız algılar, uyarmaz; örneğin ritim izlemek için tanısal amaçla programlanır.</p></li>
+</ul>
+
+<h2>Hangi hastaya hangi mod?</h2>
+<ul>
+<li><p><strong>Sinüs düğümü hastalığı:</strong> DDD(R); gereksiz RV pacing'i azaltan algoritmalarla.</p></li>
+<li><p><strong>Sinüs ritminde AV blok:</strong> DDD(R). VVI'ya göre pacemaker sendromu ve AF daha az görülür.</p></li>
+<li><p><strong>Kalıcı AF + bradikardi veya AV blok:</strong> VVI(R).</p></li>
+<li><p><strong>Kronotropik yetersizlik:</strong> Hız yanıtı (R) eklenir: Egzersizde sinüs hızı yeterince artmıyorsa sensörler (aktivite, solunum) hızı artırır.</p></li>
+<li><p><strong>HFrEF + pacing ihtiyacı:</strong> RV pacing yerine CRT veya konduksiyon sistemi pacing düşünülür.</p></li>
+</ul>
+
+<h2>Kalıcı pacemaker endikasyonları</h2>
+<p>2021 ESC kalp pili ve CRT kılavuzuna göre. Önce geri dönüşlü nedenler (ilaç, hiperkalemi, hipotiroidi, akut MI, Lyme hastalığı, uyku apnesi) dışlanmalıdır.</p>
+<h3>Sinüs düğümü disfonksiyonu</h3>
+<ul>
+<li><p>Semptomların bradikardiye bağlı olduğu gösterilmişse (I, B).</p></li>
+<li><p>Taşikardi–bradikardi sendromunda, taşikardiyi ilaçla tedavi edebilmek ya da sonlandırma sonrası duraklamalar nedeniyle (IIa).</p></li>
+<li><p>Asemptomatik sinüs bradikardisinde pacemaker önerilmez (III).</p></li>
+</ul>
+<h3>AV blok</h3>
+<ul>
+<li><p><strong>Üçüncü derece ve yüksek dereceli AV blok, Mobitz tip II:</strong> Sinüs ritminde semptom olsun olmasın (I, C).</p></li>
+<li><p><strong>Kalıcı AF ve yavaş ventrikül yanıtı veya yüksek dereceli AV blok:</strong> (I, C).</p></li>
+<li><p><strong>Mobitz tip I veya 2:1 blok:</strong> Semptomatikse ya da EPS'de bloğun His içi veya altı düzeyde olduğu gösterilmişse (IIa, C).</p></li>
+<li><p><strong>Birinci derece AV blok:</strong> PR çok uzun (&gt;300 ms) olup pacemaker sendromuna benzer semptom varsa (IIa, C).</p></li>
+</ul>
+<h3>Dal blokları</h3>
+<ul>
+<li><p><strong>Alternan dal bloğu:</strong> (I, C).</p></li>
+<li><p><strong>Dal bloğu + açıklanamayan senkop:</strong> EPS'de HV ≥70 ms veya His altı ikinci–üçüncü derece blok gösterilirse (I, B).</p></li>
+<li><p>Asemptomatik dal bloğunda pacemaker önerilmez (III).</p></li>
+</ul>
+<h3>Refleks senkop</h3>
+<ul>
+<li><p>40 yaş üstü, ağır, öngörülemeyen ve tekrarlayan senkopu olan hastada şu durumlardan biri varsa çift odacıklı pacing endikedir (I, A): kayıtla belgelenmiş &gt;3 sn semptomatik veya &gt;6 sn asemptomatik asistoli (sinüs arresti veya AV blok), kardiyoinhibitör karotis sinüs sendromu ya da tilt testinde asistolik senkop.</p></li>
+<li><p>Belirgin vazodepresör bileşeni olan hastada pacemaker semptomları tam düzeltmez.</p></li>
+</ul>
+<h3>Özel durumlar</h3>
+<ul>
+<li><p><strong>TAVI sonrası:</strong> 24–48 saati aşan tam veya yüksek dereceli AV blok (I, C).</p></li>
+<li><p><strong>Kardiyak cerrahi ve akut MI sonrası:</strong> Blok kendiliğinden düzelebileceği için genellikle 5–7 gün beklenir.</p></li>
+<li><p><strong>İnferior MI'daki AV blok:</strong> Çoğunlukla düğüm düzeyindedir ve geçicidir. <strong>Anterior MI'daki AV blok:</strong> İnfranodaldir ve prognozu kötüdür.</p></li>
+</ul>
+
+<h2>Pace EKG'si</h2>
+<ul>
+<li><p><strong>Atriyal pacing:</strong> Spike'tan sonra P dalgası gelir.</p></li>
+<li><p><strong>RV apeks pacing:</strong> Uyarı sağ ventrikülden başlayıp sola kastan kasa yayıldığı için QRS geniştir ve <strong>sol dal bloğu morfolojisindedir</strong>. Aks sola ve yukarıya sapar (apeksten tabana doğru yayılım).</p></li>
+<li><p><strong>RV septal pacing:</strong> Yine sol dal bloğu morfolojisi, ama aks daha normaldir.</p></li>
+<li><p><strong>Biventriküler pacing (CRT):</strong> QRS RV pacing'e göre daralır. LV lead'i lateral duvardan uyardığı için V1'de dominant R (sağ dal bloğuna benzer görünüm) ve D1'de negatif QRS görülebilir.</p></li>
+<li><p><strong>Sol dal alanı pacing:</strong> V1'de qR veya rSR' ("psödo sağ dal bloğu") paterni; QRS daha dardır.</p></li>
+<li><p><strong>İkincil ST-T değişiklikleri:</strong> Pace ritminde ST-T QRS'e zıt yöndedir; iskemi değerlendirmesi zorlaşır (Sgarbossa kriterleri burada da kullanılır).</p></li>
+</ul>
+
+<h2>Kardiyak resenkronizasyon tedavisi (CRT)</h2>
+<h3>Mantık</h3>
+<ul>
+<li><p>Sol dal bloğunda septum erken, lateral duvar geç kasılır. Bu dissenkroni atım hacmini düşürür, mitral yetersizliğini artırır ve ventrikülü genişletir.</p></li>
+<li><p>CRT, RV lead'i ve koroner sinüs üzerinden LV lead'iyle iki ventrikülü eşzamanlı uyarır. Atriyal lead AV senkronizasyonu sağlar.</p></li>
+<li><p><strong>Yanıt:</strong> Semptomları, EF'yi, hastaneye yatışı ve mortaliteyi iyileştirir. En iyi yanıt geniş QRS'li, sol dal bloğu morfolojili, iskemik olmayan ve kadın hastalarda görülür.</p></li>
+<li><p><strong>Etkili olması için</strong> biventriküler pacing oranı mümkün olduğunca %100'e yakın (&gt;%98) olmalıdır. AF'de hızlı kendi atımlar bu oranı düşürür; gerekirse AV düğüm ablasyonu yapılır.</p></li>
+</ul>
+<h3>Endikasyonlar (2026 ESC kalp yetmezliği kılavuzu)</h3>
+<p>Optimal medikal tedaviye rağmen semptomatik, EF ≤%35 ve sinüs ritminde olan hasta için:</p>
+<ul>
+<li><p>Sol dal bloğu, QRS ≥150 ms (I, A)</p></li>
+<li><p>Sol dal bloğu, QRS 130–149 ms (IIa, C)</p></li>
+<li><p>Sol dal bloğu dışı morfoloji, QRS ≥150 ms (IIa, C)</p></li>
+<li><p>Sol dal bloğu dışı morfoloji, QRS 130–149 ms (IIb, C)</p></li>
+<li><p>QRS &lt;130 ms: CRT önerilmez (III, A); yüksek dereceli AV blok nedeniyle pacing endikasyonu olanlar hariç.</p></li>
+<li><p><strong>Yüksek dereceli AV blok + HFrEF:</strong> NYHA sınıfı ve QRS genişliğinden bağımsız olarak RV pacing yerine CRT (IIa, B). 2021 pacing kılavuzunda bu öneri Class I idi.</p></li>
+<li><p><strong>CRT'ye yükseltme:</strong> Pacemakerı veya ICD'si olup EF ≤%35, belirgin RV pacing oranı ve optimal tedaviye rağmen kötüleşen kalp yetmezliği (IIa, B).</p></li>
+<li><p><strong>Kalıcı AF:</strong> Hız kontrolü kötü, ağır semptomatik ve kalp yetmezliği nedeniyle yatışı olan hastada AV düğüm ablasyonu + CRT (IIa, B).</p></li>
+</ul>
+<h3>CRT-P mi, CRT-D mi?</h3>
+<ul>
+<li><p><strong>CRT-P:</strong> Yalnız resenkronizasyon ve pacing yapar.</p></li>
+<li><p><strong>CRT-D:</strong> Ek olarak ICD işlevi taşır.</p></li>
+<li><p>Hastanın ayrıca ICD endikasyonu varsa CRT-D seçilir. İskemik olmayan, ileri yaşlı ve eşlik eden hastalığı çok olan hastada CRT-P tercih edilebilir; karar ortak verilir.</p></li>
+</ul>
+
+<h2>Konduksiyon sistemi pacing</h2>
+<ul>
+<li><p><strong>Mantık:</strong> Kastan kasa yayılım yerine ileti sistemini doğrudan uyarıp normale yakın, dar QRS'li bir aktivasyon sağlamak.</p></li>
+<li><p><strong>His demeti pacing:</strong> En fizyolojik yöntemdir, ama capture eşikleri daha yüksek ve değişkendir, algılama sorunları olabilir.</p></li>
+<li><p><strong>Sol dal alanı pacing (LBBAP):</strong> Lead septumun içine, sol dal bölgesine vidalanır. Eşikler düşük ve stabildir, uygulaması daha kolaydır; günümüzde giderek yaygınlaşıyor.</p></li>
+<li><p><strong>Kimde düşünülür?</strong> Yüksek oranda ventrikül pacing'i beklenen AV bloklu hastalarda (pacing'e bağlı kardiyomiyopatiyi önlemek için); CRT adayı olup koroner sinüse lead yerleştirilemeyen hastalarda; "pace and ablate" stratejisinde.</p></li>
+<li><p><strong>Kılavuz durumu:</strong> 2021 ESC kılavuzu His pacing'e sınırlı yer verir (örneğin koroner sinüs lead'i başarısız olan CRT adaylarında). 2025 ESC/EHRA konsensüs belgesi konduksiyon sistemi pacing için güncel hasta seçimi önerileri sunar. Büyük randomize çalışmalar sürmektedir.</p></li>
+</ul>
+
+<h2>ICD</h2>
+<h3>Ne yapar?</h3>
+<ul>
+<li><p><strong>Algılama:</strong> Kalp hızını programlanmış zonlara göre değerlendirir. Örnek: VT zonu 170–200/dk, VF zonu &gt;200/dk. Belirli sayıda atım zon içinde kalırsa ritmi tanımlar.</p></li>
+<li><p><strong>SVT ayrımı:</strong> Ani başlangıç, düzenlilik ve morfoloji kriterleriyle sinüs taşikardisini ve AF'yi VT'den ayırmaya çalışır. Uygunsuz şokları önlemek için önemlidir.</p></li>
+<li><p><strong>ATP (antitaşikardi pacing):</strong> VT'den biraz daha hızlı bir dizi uyarı vererek reentry halkasını keser. Ağrısızdır; monomorfik VT'lerin çoğunu sonlandırır.</p></li>
+<li><p><strong>Kardiyoversiyon ve defibrilasyon:</strong> ATP başarısızsa ya da ritim VF ise şok verir (genellikle 30–40 J'a kadar).</p></li>
+<li><p><strong>Bradikardi pacing:</strong> Transvenöz ICD aynı zamanda pacemaker gibi çalışır (S-ICD hariç).</p></li>
+</ul>
+<h3>Defibrilatör kodu (NBD)</h3>
+<ul>
+<li><p><strong>1. harf:</strong> Şokun verildiği odacık · <strong>2. harf:</strong> ATP'nin verildiği odacık · <strong>3. harf:</strong> Taşikardiyi algılama yöntemi (E: elektrogram) · <strong>4. harf:</strong> Bradikardi pacing modu (NBG kodu ile)</p></li>
+<li><p>Örnek: VVE-DDDR, ventrikülde şok ve ATP veren, elektrogramla algılayan, DDDR modunda bradikardi pacing'i yapan bir ICD'dir.</p></li>
+</ul>
+<h3>Endikasyonlar (2026 ESC kalp yetmezliği kılavuzu)</h3>
+<ul>
+<li><p><strong>Sekonder profilaksi:</strong> Hemodinamik instabiliteye yol açan ventriküler aritmiden kurtulan hasta (I, A). Geri dönüşlü bir neden olmamalıdır.</p></li>
+<li><p><strong>Primer profilaksi, iskemik:</strong> NYHA II–III semptomatik HFrEF, EF ≤%35, en az 3 ay optimal tedaviye rağmen (I, B).</p></li>
+<li><p><strong>Primer profilaksi, iskemik olmayan:</strong> NYHA II–III semptomatik HFrEF, EF ≤%35, en az 3 ay optimal tedaviye rağmen (IIa, B).</p></li>
+<li><p>Her iki durumda iyi fonksiyonel durumda 1 yıldan uzun yaşam beklentisi gerekir.</p></li>
+<li><p>Kalp yetmezliği dışındaki endikasyonlar (HKMP, aritmojenik kardiyomiyopati, uzun QT, Brugada sendromu) ilgili hastalığın risk skorlarına ve 2022 ESC ventriküler aritmi kılavuzuna göre belirlenir.</p></li>
+</ul>
+<h3>Kontrendikasyonlar</h3>
+<ul>
+<li><p>MI'dan sonraki ilk 40 gün içinde primer profilaksi (III, B).</p></li>
+<li><p>Tedaviye dirençli NYHA IV; CRT, LVAD veya kalp nakli adayı değilse (III).</p></li>
+<li><p>Beklenen yaşam süresi &lt;1 yıl, kesintisiz VT (önce aritmi kontrol edilmeli), geri dönüşlü neden.</p></li>
+<li><p><strong>Köprü:</strong> Ani ölüm riski olan hastada kalıcı karar verilene kadar giyilebilir defibrilatör düşünülebilir.</p></li>
+</ul>
+<h3>Transvenöz ICD mi, S-ICD mi?</h3>
+<ul>
+<li><p><strong>S-ICD avantajları:</strong> Damar ve kalp içi lead yok; lead komplikasyonları ve sistemik enfeksiyon riski düşük. Genç hastada, damar yolu sorunu veya enfeksiyon riski yüksek olanlarda tercih edilir.</p></li>
+<li><p><strong>S-ICD yapamadıkları:</strong> Bradikardi pacing'i, ATP, CRT. Pacing ihtiyacı olan veya ATP ile kolayca sonlanacak monomorfik VT'si olan hastada uygun değildir.</p></li>
+</ul>
+
+<h2>Mıknatısın etkisi</h2>
+<ul>
+<li><p><strong>Pacemaker:</strong> Mıknatıs konunca cihaz <strong>asenkron moda</strong> (VOO veya DOO) geçer; algılamayı bırakıp sabit hızda uyarır. Cerrahide elektrokoter parazitinin cihazı susturmasını önlemek için kullanılır.</p></li>
+<li><p><strong>ICD:</strong> Mıknatıs konunca <strong>taşikardi tedavileri (ATP ve şok) askıya alınır</strong>; bradikardi pacing'i değişmez. Uygunsuz şoklar sırasında ya da cerrahide kullanılır. Pacing'e bağımlı ICD hastasında elektrokoter için cihazın programlanması gerekir.</p></li>
+<li><p>Mıknatıs kaldırılınca cihaz eski ayarına döner.</p></li>
+</ul>
+
+<h2>Sorunlar ve komplikasyonlar</h2>
+<h3>Erken dönem</h3>
+<ul>
+<li><p>Pnömotoraks (subklavyen ponksiyonda), cep hematomu (antikoagülan ve antiplateletle artar), lead yer değiştirmesi (en sık ilk haftalarda), kardiyak perforasyon ve tamponat.</p></li>
+</ul>
+<h3>Geç dönem</h3>
+<ul>
+<li><p><strong>Cihaz enfeksiyonu:</strong> Cep enfeksiyonu veya lead endokarditi. Tedavisi genellikle tüm sistemin çıkarılmasıdır.</p></li>
+<li><p><strong>Lead'e bağlı triküspit yetersizliği</strong></p></li>
+<li><p><strong>Pacing'e bağlı kardiyomiyopati:</strong> Yüksek oranda RV pacing'i alan hastada (%20'nin üzerinde) dissenkroniye bağlı EF düşüşü; CRT'ye veya konduksiyon sistemi pacing'e yükseltme gerekir.</p></li>
+<li><p>Lead kırılması ve izolasyon hasarı, pil bitmesi.</p></li>
+</ul>
+<h3>Çalışma sorunları</h3>
+<ul>
+<li><p><strong>Capture kaybı:</strong> Spike var, ama ardından P veya QRS yok. Neden: lead yer değiştirmesi, eşik artışı (hiperkalemi, ilaç, iskemi), lead hasarı.</p></li>
+<li><p><strong>Undersensing (algılayamama):</strong> Cihaz kendi atımı görmez, gereksiz yere uyarır; spike'lar kendi QRS'lerin üstüne veya T dalgasına denk gelir.</p></li>
+<li><p><strong>Oversensing (fazla algılama):</strong> Cihaz kas aktivitesi, elektromanyetik parazit veya T dalgası gibi sinyalleri kalp atımı sanır ve susar; duraklamalar olur. ICD'de uygunsuz şoka yol açabilir.</p></li>
+<li><p><strong>Pacemaker sendromu:</strong> VVI pacing'de atriyum ve ventrikül senkronize kasılmaz; atriyum kapalı AV kapaklara karşı kasılabilir (top atışı a dalgası). Yorgunluk, baş dönmesi, boyunda pulsasyon ve hipotansiyon olur. Çözüm: çift odacıklı pacing.</p></li>
+<li><p><strong>Pacemaker aracılı taşikardi (PMT):</strong> DDD'de ventrikül atımı retrograd olarak atriyuma iletilir; cihaz bu P'yi algılayıp ventrikülü yine uyarır ve sonsuz döngü kurulur. Hız üst izleme hızındadır. Mıknatıs ya da PVARP'nin (ventrikül sonrası atriyal refrakter periyot) uzatılması döngüyü keser.</p></li>
+</ul>
+
+<h2>Sınavda en çok karışan noktalar</h2>
+<ul>
+<li><p>Kod sırası: uyarılan odacık, algılanan odacık, tepki, hız yanıtı. "VVO" diye bir mod yoktur; asenkron mod VOO'dur.</p></li>
+<li><p>DDD algıladığı P'ye göre ventrikülü tetikler (atriyal izleme); DDI tetiklemez. AF'de DDD üst hızda ventrikülü hızlandırmasın diye mod değiştirme ile DDI benzeri moda geçilir.</p></li>
+<li><p>Kalıcı AF'de VVI(R); sinüs ritminde AV blokta DDD(R).</p></li>
+<li><p>RV apeks pacing'de QRS sol dal bloğu morfolojisinde ve aks sola–yukarı; CRT'de V1'de R dominant olabilir.</p></li>
+<li><p>LV lead'i koroner sinüs üzerinden sol ventrikül epikardiyal venine konur; sol ventrikül boşluğuna girilmez.</p></li>
+<li><p>Mıknatıs: pacemaker asenkron moda geçer; ICD'de şok ve ATP kapanır, pacing devam eder.</p></li>
+<li><p>Mobitz II ve tam AV blokta semptom olmasa da pacemaker gerekir; Mobitz I genellikle semptom veya infranodal düzey gerektirir.</p></li>
+<li><p>Primer ICD: iskemik Class I, iskemik olmayan Class IIa; MI'dan sonraki 40 gün içinde takılmaz.</p></li>
+<li><p>CRT: sol dal bloğu ve QRS ≥150 ms Class I; 130–149 ms aralığına ve morfolojiye göre sınıf düşer; QRS &lt;130 ms'de önerilmez.</p></li>
+<li><p>S-ICD pacing ve ATP yapamaz.</p></li>
+</ul>

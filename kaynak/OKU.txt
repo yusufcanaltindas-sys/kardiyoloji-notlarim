@@ -1,0 +1,10 @@
+Kardiyoloji Notlarım - kaynak kodu ve imza anahtarı
+Güncelleme için: content/ klasörüne yeni konu eklenir, build_content.py içindeki TOP listesine yazılır,
+AndroidManifest.xml içindeki versionCode artırılır, build.sh çalıştırılır.
+anahtar.jks değişmemeli: farklı anahtarla imzalanan sürüm eskisinin üzerine kurulmaz. Parola: kardiyonot
+Gerekenler (Ubuntu): aapt apksigner zipalign android-sdk-platform-23 dalvik-exchange, python3-bs4, JDK
+
+Sürüm 2.0'dan itibaren notlar internetten güncellenir:
+GitHub deposu yusufcanaltindas-sys/kardiyoloji-notlarim. publish.sh notları derleyip depoya yükler;
+uygulama açılınca version.json'a bakar, sürüm yeniyse content.js ve resimleri indirir.
+Yalnız uygulamanın kendisi (düğmeler, özellikler) değişirse yeni APK gerekir.

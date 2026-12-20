@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="440" viewBox="0 0 700 440" font-family="Roboto, sans-serif">
+<rect width="700" height="440" fill="#fff"/>
+<style>.th{font-size:16px;font-weight:600;fill:#1b2f6b}.ts{font-size:14px;fill:#444}.lv{fill:none;stroke:#D0342C;stroke-width:2.4;stroke-linejoin:round}.rv{fill:none;stroke:#2F6FD0;stroke-width:2.4;stroke-linejoin:round;stroke-dasharray:6 3}</style>
+<text class="th" x="40" y="45">Karekök işareti (dip and plateau)</text>
+<line x1="50" y1="190" x2="470" y2="190" stroke="#bbb"/>
+<path class="lv" d="M60,170 C70,170 75,92 100,90 C125,88 135,187 148,187 C155,187 158,172 168,170 L260,170 C270,170 275,92 300,90 C325,88 335,187 348,187 C355,187 358,172 368,170 L460,170"/>
+<path class="rv" d="M60,170 C70,170 75,152 100,150 C125,148 135,187 148,187 C155,187 158,172 168,170 L260,170 C270,170 275,152 300,150 C325,148 335,187 348,187 C355,187 358,172 368,170 L460,170"/>
+<text class="ts" x="148" y="208" text-anchor="middle">Dip</text><text class="ts" x="214" y="160" text-anchor="middle">Plato</text>
+<line x1="478" y1="96" x2="506" y2="96" stroke="#D0342C" stroke-width="2.4"/><text class="ts" x="512" y="101">Sol ventrikül</text>
+<line x1="478" y1="122" x2="506" y2="122" stroke="#2F6FD0" stroke-width="2.4" stroke-dasharray="6 3"/><text class="ts" x="512" y="127">Sağ ventrikül</text>
+<text class="ts" x="478" y="162">Diyastolde iki eğri</text><text class="ts" x="478" y="180">üst üste: eşitlenme</text>
+<text class="th" x="40" y="250">İnspiryumda zıt yön (diskordans)</text>
+<rect x="192" y="282" width="132" height="110" rx="4" fill="#e6e6e6"/>
+<line x1="50" y1="392" x2="470" y2="392" stroke="#bbb"/>
+<path class="lv" d="M60,390 C65,390 68,300 78,300 C88,300 92,390 100,390 L126,390 C131,390 134,300 144,300 C154,300 158,390 166,390 L192,390 C197,390 200,325 210,325 C220,325 224,390 232,390 L258,390 C263,390 266,325 276,325 C286,325 290,390 298,390 L324,390 C329,390 332,300 342,300 C352,300 356,390 364,390 L390,390 C395,390 398,300 408,300 C418,300 422,390 430,390 L456,390"/>
+<path class="rv" d="M60,390 C65,390 68,360 78,360 C88,360 92,390 100,390 L126,390 C131,390 134,360 144,360 C154,360 158,390 166,390 L192,390 C197,390 200,342 210,342 C220,342 224,390 232,390 L258,390 C263,390 266,342 276,342 C286,342 290,390 298,390 L324,390 C329,390 332,360 342,360 C352,360 356,390 364,390 L390,390 C395,390 398,360 408,360 C418,360 422,390 430,390 L456,390"/>
+<text class="ts" x="126" y="414" text-anchor="middle">Ekspiryum</text><text class="ts" x="258" y="414" text-anchor="middle">İnspiryum</text><text class="ts" x="390" y="414" text-anchor="middle">Ekspiryum</text>
+<text class="ts" x="478" y="320">İnspiryumda:</text><text class="ts" x="478" y="340">sol ventrikül ↓</text><text class="ts" x="478" y="360">sağ ventrikül ↑</text>
+</svg>
