@@ -19,6 +19,7 @@ TOP=[
 ('kalp-pilleri', 'Kalp pilleri, CRT ve ICD', 'Aritmi, senkop ve cihazlar', 'content/konu/kalp-pilleri.html', 0),
 ('aks', 'Akut koroner sendrom (AKS)', 'Koroner arter hastalığı', 'content/aks.html', 0),
 ('aks-mi', 'AKS: 2026 MI tanımı ve MI komplikasyonları', 'Koroner arter hastalığı', 'content/konu/aks-mi.html', 0),
+('mi-mekanik', 'MI\'nın mekanik komplikasyonları (ayrıntılı)', 'Koroner arter hastalığı', 'content/konu/mi-mekanik.html', 0),
 ('kalp-yetmezligi', 'Kalp yetmezliği (2026 ESC)', 'Kalp yetmezliği ve yoğun bakım', 'content/konu/kalp-yetmezligi.html', 0),
 ('yogun-bakim', 'Kardiyoloji yoğun bakım: şok, destek cihazları, acil durumlar', 'Kalp yetmezliği ve yoğun bakım', 'content/konu/yogun-bakim.html', 0),
 ('hkmp', 'Hipertrofik kardiyomiyopati (HKMP)', 'Kardiyomiyopatiler', 'content/hkmp.html', 0),
