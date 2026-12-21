@@ -44,6 +44,7 @@ TOP=[
 ('pulmoner-hipertansiyon', 'Pulmoner hipertansiyon (PH)', 'Pulmoner hastalıklar', 'content/konu/pulmoner-hipertansiyon.html', 0),
 ('pulmoner-emboli', 'Akut pulmoner emboli', 'Pulmoner hastalıklar', 'content/konu/pulmoner-emboli.html', 0),
 ('eko-temel', 'Ekokardiyografi: temel ölçümler ve yorum', 'Görüntüleme', 'content/konu/eko-temel.html', 0),
+('eko-plax-olcum', 'Eko: PLAX ölçümleri, evre evre', 'Görüntüleme', 'content/konu/eko-plax-olcum.html', 0),
 ('eriskin-dogumsal', 'Erişkin doğumsal kalp hastalıkları', 'Diğer konular', 'content/konu/eriskin-dogumsal.html', 0),
 ('kisa-konular', 'Hipertansiyon, lipid, kalp dışı cerrahi, gebelik', 'Diğer konular', 'content/konu/kisa-konular.html', 0)]
 REN={'Mitral yetersizliğinde fizik muayene':'Fizik muayene','Mitral yetersizliğinde ekokardiyografi':'Ekokardiyografi','Mitral yetersizliğinde takip':'Takip','Mitral yetersizliğinde en çok karışan noktalar':'Sınavda en çok karışan noktalar'}
