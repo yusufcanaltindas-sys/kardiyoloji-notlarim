@@ -2,6 +2,7 @@ import re,json,hashlib
 from bs4 import BeautifulSoup
 TOP=[
 ('kalp-sesleri', 'Kalp sesleri ve üfürüm manevraları', 'Fizik muayene', 'content/konu/kalp-sesleri.html', 0),
+('ufurumler', 'Üfürümler: tipleri, nedenleri ve ayırıcı tanı', 'Fizik muayene', 'content/konu/ufurumler.html', 0),
 ('nabiz', 'Nabız muayenesi ve özel nabızlar', 'Fizik muayene', 'content/konu/nabiz.html', 0),
 ('juguler-ven', 'Juguler ven muayenesi ve dalgaları', 'Fizik muayene', 'content/konu/juguler-ven.html', 0),
 ('ekg-normal', 'Normal ileti ve QRS', 'EKG', 'content/konu/ekg-normal.html', 0),
